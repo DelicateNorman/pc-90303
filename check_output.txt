@@ -1,0 +1,5 @@
+Reference entropy tests: 264 updates; 210 balanced; 47 biased splits; 169 strict drops
+Basis-change control: potential 0 -> 1
+8 input labels, Z fusion and 4 adaptive variants; 64 product laws and 3 cuts
+Nonproduct control: 2.82842712 would exceed 1
+64 two-triangle phase strings; 21 high-rate equalities, including endpoints
